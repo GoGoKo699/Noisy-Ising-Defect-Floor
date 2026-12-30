@@ -73,3 +73,9 @@ Read each entry after the preceding one. The first group builds the vocabulary f
 **M30 · What has been prepared?** Separate low energy from global coherence.
 
 [Overview](../README.md) · [Sources](../references/README.md)
+
+## Apply the final milestone
+
+Construct the segment seeds and all parallel splits for eleven spins at range four. Trace a flip of the middle seed immediately before and after it sends its copy. Derive the range at which the two asymptotic lower bounds agree.
+
+[Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)

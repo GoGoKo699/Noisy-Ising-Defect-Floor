@@ -4,6 +4,12 @@ Start every spin along +X. After each local gate layer, depolarize every site in
 
 Short circuits leave distant spins independent. Long circuits accumulate entropy that cannot fit into a nearly ordered spin configuration. A recursive preparation between these two limits reaches the bound in depth of order 1/√p. The protocol uses all sites as data, with no external memory, resets or measurements.
 
+## How far should a gate reach on a line?
+
+Allow disjoint two-spin gates across at most R lattice spacings, still charging noise on every site after each layer. The optimal nearest-neighbor defect density has order **max{√(p/R), p ln(1/p)}**. The improvement stops at range of order 1/[p ln²(1/p)]. Even unrestricted pairings leave a logarithmic depth cost because one spin can influence only twice as many sites per layer.
+
+The [range proof](science/extension.md) builds a line of seeds and fills their segments in parallel. The [schedule check](verification/check_extension.py) follows each possible error through the handoff between stages.
+
 ## Read and reproduce
 
 - [Model and theorem](science/results.md) · [Copying a spin into smaller boxes](science/box-copying.md)
