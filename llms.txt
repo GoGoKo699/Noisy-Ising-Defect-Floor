@@ -6,3 +6,8 @@ Begin with README.md. Use science/results.md for hypotheses, resource accounting
 Read science/box-copying.md for copying a spin into smaller boxes. Keep the assumptions in science/results.md with any quotation of the result.
 For study follow learning/README.md through M01–M30. Check prior work in references/README.md.
 Use verification/README.md to interpret verification/check.py. Finite examples test mechanisms and conventions.
+
+## The gate range at which faster ordering stops
+
+- [Model and proof](science/extension.md) — The optimized noisy Ising line has defect density of order max{√(p/R), p ln(1/p)}, with saturation at range of order 1/[p ln²(1/p)].
+- [Finite check](verification/check_extension.py)
