@@ -1,0 +1,8 @@
+# How few domain walls survive noisy Ising preparation?
+
+Start every spin along +X. After each local gate layer, depolarize every site independently with probability p. For any fixed spatial dimension, **the minimum density of disagreeing nearest neighbors is of order √p** when the controls preserve the global spin flip.
+
+Begin with README.md. Use science/results.md for hypotheses, resource accounting and statements.
+Read science/box-copying.md for copying a spin into smaller boxes. Keep the assumptions in science/results.md with any quotation of the result.
+For study follow learning/README.md through M01–M30. Check prior work in references/README.md.
+Use verification/README.md to interpret verification/check.py. Finite examples test mechanisms and conventions.
