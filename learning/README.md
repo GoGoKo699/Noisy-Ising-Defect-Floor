@@ -79,3 +79,7 @@ Read each entry after the preceding one. The first group builds the vocabulary f
 Construct the segment seeds and all parallel splits for eleven spins at range four. Trace a flip of the middle seed immediately before and after it sends its copy. Derive the range at which the two asymptotic lower bounds agree.
 
 [Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)
+
+## Applying the final milestone to [a noisy sweep with an uncertain crossing](../science/noisy-sweep.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) (Cambridge, 2018) for the relation between channels, measurement effects and outcome probabilities. Count the nonidentity sites of a spin string. Explain why its decay rate depends on its length even though each spin has the same rate. Compare your calculation with the [finite check](../verification/check_noisy_sweep.py).
